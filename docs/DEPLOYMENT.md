@@ -1,7 +1,9 @@
 # Vercel deployment preparation
 
-Nothing is deployed. Vercel Hobby and its provided subdomain are the approved
-hosting scope; actual project/origin and publication approval remain pending.
+Repository publication is complete at https://github.com/iimoon/forma. Nothing is
+deployed. Vercel Hobby and its provided subdomain are the approved hosting scope;
+actual project/origin creation, deployment authorization, live-host qualification
+and beta approval remain pending.
 The identified Fontkit notice gate is closed; preserve all distribution notices.
 
 The existing vercel.json builds only dist using npm ci and npm run build.
@@ -26,10 +28,10 @@ No runtime environment variables, backend keys or VITE_* secrets are required by
 this source. Leave project environment variables empty; do not add analytics,
 integrations or credentials. Vite environment values are client-visible.
 
-1. Review the staged source snapshot and its SHA-256 manifest, public attribution
-   and notices. Publish only that reviewed snapshot when separately approved;
-   keep the original development repository/history private. Use iimoon and the
-   exact account-provided private GitHub noreply address for future owner commits.
+1. Review the published repository's source snapshot, SHA-256 manifest, public
+   attribution and notices before deployment. Keep the original development
+   repository/history private. Use iimoon and the exact account-provided private
+   GitHub noreply address for future owner commits.
 2. After explicit deployment approval, import only the sanitized repository into
    a Vercel Hobby project. Root directory: repository root. Framework: Vite;
    install: `npm ci`; build: `npm run build`; output: `dist`. Use the checked-in
@@ -46,10 +48,10 @@ integrations or credentials. Vite environment values are client-visible.
    URLs have separate storage. Verify the served artifact/notice contents and
    expected asset filenames; a successful remote rebuild is not proof of byte
    identity to the local build. Recheck any affected differences.
-6. Verify public support links after the owner creates the repository. The copy
-   currently truthfully says publication/private reporting are pending. Once they
-   exist, update that status consistently, rebuild and check the changed artifact
-   before announcement. Never publish an unverified private-reporting link.
+6. Verify public support links and private-reporting configuration before
+   announcement. The repository is published and GitHub Issues is the intended
+   public support channel; do not claim private vulnerability reporting is enabled
+   until it is configured and verified. Never publish an unverified link.
 7. Retain the accepted source/lockfile/build receipt and compatible prior artifacts
    privately. Before the first subsequent deployment, test waiting tabs, old-asset
    reachability at the stable origin and compatible rollback. A retained Vercel
