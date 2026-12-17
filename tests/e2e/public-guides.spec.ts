@@ -1,0 +1,25 @@
+import {expect,test} from '@playwright/test'
+import {AxeBuilder} from '@axe-core/playwright'
+
+for(const width of [390,1440])for(const theme of ['light','dark'] as const)test(`public guides ${width}px ${theme}: navigation, recovery guidance and accessibility`,async({page,browserName})=>{
+ await page.setViewportSize({width,height:844})
+ await page.emulateMedia({colorScheme:theme,reducedMotion:'reduce'})
+ await page.goto('/')
+ await page.locator('.public-footer').getByRole('link',{name:'Help',exact:true}).click()
+ await expect(page).toHaveURL(/\/help$/)
+ await expect(page).toHaveTitle('Help · Forma')
+ await expect(page.getByRole('heading',{level:1})).toBeVisible()
+ await page.getByRole('navigation',{name:'Help topics'}).getByRole('link',{name:'When something needs a second look'}).click()
+ await expect(page.getByRole('heading',{name:'When something needs a second look',exact:true})).toBeInViewport()
+ await expect(page.locator('#troubleshooting')).toContainText('Don’t clear site data to resolve a conflict.')
+ if(browserName!=='firefox')expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations).toEqual([])
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ await page.locator('.public-footer').getByRole('link',{name:'Privacy & local data',exact:true}).click()
+ await expect(page).toHaveURL(/\/privacy$/)
+ await expect(page).toHaveTitle('Privacy & local data · Forma')
+ await expect(page.getByRole('table',{name:'How Forma uses browser storage'})).toBeVisible()
+ await expect(page.locator('#exports')).toContainText('unencrypted')
+ await expect(page.locator('#protecting-work')).toContainText('isn’t a backup guarantee')
+ if(browserName!=='firefox')expect((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze()).violations).toEqual([])
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})

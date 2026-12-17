@@ -1,0 +1,28 @@
+html[data-theme=light] {color-scheme:light;}
+html[data-theme=dark] {
+ color-scheme:dark;
+ --background:#222526; --foreground:#f0f1ed; --surface:#303335; --card:#282b2d;
+ --card-foreground:#f0f1ed; --popover:#303335; --popover-foreground:#f0f1ed;
+ --muted:#353a36; --muted-foreground:#bfc5bd; --subtle-foreground:#b0b7ad;
+ --border:#505653; --border-strong:#899185; --input:#667062;
+ --secondary:#3c423d; --secondary-foreground:#e4ebde;
+ --accent:#46503f; --accent-foreground:#f4f7ef;
+ --primary:#c4d3b5; --primary-foreground:#20261e; --primary-hover:#d6e3c9; --primary-active:#afc39f;
+ --ring:#c2d2b3; --sage:#adbca0; --sage-deep:#bacbac;
+ --destructive:#ffb3a8; --destructive-foreground:#252525;
+ --danger-surface:#482e2b; --danger-border:#9b665c;
+ --warning:#efd4a7; --warning-surface:#3f3828; --warning-border:#8f7b52;
+ --success:#c3d9b8; --success-surface:#303f2c;
+ --canvas:#202324; --canvas-dot:#535c50; --overlay:#00000099;
+}
+.theme-toggle {display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--foreground);cursor:pointer;}
+.theme-toggle:hover {background:var(--accent);}
+.site-theme-toggle {position:fixed;right:var(--space-4);bottom:var(--space-4);z-index:40;}
+.template-studio:fullscreen,.invoice-editor:fullscreen {background:var(--background);color:var(--foreground);overflow:auto;padding:var(--space-5);width:100%;height:100%;}
+.template-studio:fullscreen .design-inspector[data-canvas=true] .studio-canvas {display:block;} .template-studio:fullscreen .design-inspector[data-panels=true] :is(.studio-layers,.studio-properties) {display:block;}
+
+.canvas-camera-toolbar .canvas-fullscreen-control {display:none;} .canvas-viewport[data-immersive=true] .canvas-camera-toolbar .canvas-fullscreen-control {display:inline-flex;}
+
+.workspace-theme-control,.canvas-theme-control {display:none;}
+:fullscreen .workspace-theme-control,.canvas-viewport[data-immersive=true] .canvas-theme-control {display:inline-flex;}
+:is(.template-studio,.invoice-editor):has(.canvas-viewport[data-immersive=true]) .workspace-fullscreen-control {display:none;}

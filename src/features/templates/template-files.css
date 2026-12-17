@@ -1,0 +1,14 @@
+.template-file-dialog { width: min(100% - 2rem, 34rem); }
+.template-file-dialog .action-row { flex-wrap: wrap; }
+.template-file-options { display: grid; gap: .75rem; margin-block: 1rem; padding: 0; border: 0; min-inline-size: 0; }
+.template-file-options > label:first-child, .template-file-picker { display: grid; gap: .375rem; }
+.template-file-options input[type='text'] { inline-size: 100%; border: 1px solid var(--border); border-radius: .5rem; padding: .5rem .625rem; }
+.template-file-picker { margin-block: 1rem; }
+.template-file-picker input { max-inline-size: 100%; }
+.template-file-check { display: flex; align-items: baseline; gap: .5rem; overflow-wrap: anywhere; }
+.template-file-dialog .template-file-check { margin-block: .5rem; }
+.template-payload { overflow-wrap: anywhere; margin-block: .875rem; }
+.template-payload ul, .template-file-options ul { list-style: disc; padding-inline-start: 1.25rem; margin-block: .5rem; }
+.template-payload .template-payload-images { list-style: none; padding: 0; }
+.template-payload-images li { display: flex; align-items: center; gap: .625rem; margin-block: .375rem; }
+.template-payload-images img { width: 3rem; height: 2.25rem; object-fit: contain; background: white; }

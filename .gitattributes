@@ -1,0 +1,3 @@
+# Preserve the accepted release bytes, including fixtures and verification receipts.
+# Do not apply machine-specific newline conversion on add or checkout.
+* -text

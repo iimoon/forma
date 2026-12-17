@@ -1,0 +1,16 @@
+import {test,expect} from '@playwright/test'
+import {AxeBuilder} from '@axe-core/playwright'
+import {mkdir,writeFile} from 'node:fs/promises'
+for(const theme of ['light','dark'] as const)test(`WCAG automated integration in ${theme} theme`,async({page},testInfo)=>{
+ test.setTimeout(180000);await page.emulateMedia({colorScheme:theme,reducedMotion:'reduce'})
+ const scans:unknown[]=[]
+ const audit=async(label:string)=>{const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));scans.push({label,violations});await testInfo.attach(label,{body:JSON.stringify(violations,null,2),contentType:'application/json'});expect(violations,label).toEqual([])}
+ for(const route of ['/','/app','/app/invoices','/app/contacts','/app/templates']){await page.goto(route);await expect(page.locator('main h1').first()).toBeVisible();await audit(route)}
+ await page.getByRole('button',{name:'Import template',exact:true}).click();await audit('template import dialog');await page.keyboard.press('Escape');await expect(page.getByRole('button',{name:'Import template',exact:true})).toBeFocused()
+ await page.goto('/app/templates/new?starter=editorial');await page.getByRole('button',{name:'Create local template',exact:true}).click();await expect(page.locator('.studio-preview-status')).not.toContainText('Updating');await audit('studio');await page.getByRole('button',{name:'Save as template',exact:true}).click();await audit('template privacy dialog');await page.keyboard.press('Escape')
+ await page.getByRole('button',{name:'Export template',exact:true}).click();await expect(page.getByRole('alertdialog')).toBeVisible();await audit('template export selection');await page.getByRole('button',{name:'Review file',exact:true}).click();await expect(page.getByLabel('I approve sharing these exact contents')).toBeVisible();await audit('template export confirmation');await page.keyboard.press('Escape')
+ await page.goto('/app/invoices/new');await page.getByRole('button',{name:'Create local draft',exact:true}).click();await page.getByLabel('Seller name').fill('Accessibility Studio');await page.getByLabel('Client name').fill('Example Client');await page.getByLabel('Due date').fill('2026-12-20');await page.getByRole('button',{name:'Add line item',exact:true}).click();await page.getByLabel('Description 1').fill('Verification service');await page.getByLabel('Unit price 1').fill('25');await expect(page.locator('.invoice-save-status')).toHaveText('Saved locally')
+ for(const mode of ['Content','Design','Preview']){await page.getByRole('group',{name:'Editor view'}).getByRole('button',{name:mode,exact:true}).click();await expect(page.locator('.invoice-paper svg').first()).toBeVisible();await audit('invoice '+mode)}
+ await page.getByRole('button',{name:'Issue invoice',exact:true}).click();await expect(page.getByRole('alertdialog')).toBeVisible();await audit('issuance review');await page.keyboard.press('Escape')
+ await mkdir('artifacts/milestone-3f',{recursive:true});await writeFile(`artifacts/milestone-3f/accessibility-${theme}.json`,JSON.stringify(scans,null,2))
+})

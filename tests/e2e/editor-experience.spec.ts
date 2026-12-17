@@ -1,0 +1,70 @@
+import {expect,test,type Page} from '@playwright/test'
+import {mkdir} from 'node:fs/promises'
+async function studio(page:Page){
+  await page.goto('/app/templates/new?starter=editorial')
+  await page.getByRole('button',{name:'Create local template',exact:true}).click()
+  await page.getByRole('button',{name:'Add Ellipse',exact:true}).click()
+  await expect(page.locator('.studio-preview-status')).not.toContainText('Updating')
+}
+test('released placement remains at the pointer position until measured geometry replaces it, independently of saving',async({page})=>{
+  await studio(page)
+  await page.getByRole('combobox',{name:'Sample length',exact:true}).selectOption('200')
+  await expect(page.locator('.studio-preview-status')).not.toContainText('Updating')
+  const target=page.getByRole('button',{name:'Select Ellipse',exact:true}).first();await target.scrollIntoViewIfNeeded();const box=await target.boundingBox()
+  if(!box)throw new Error('No ellipse')
+  const counter=page.locator('.studio-paper-stack'),before=await counter.getAttribute('data-resolve-count')
+  await page.keyboard.down('Alt');await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down()
+  await page.mouse.move(box.x+box.width/2+45,box.y+box.height/2+25,{steps:30})
+  expect(await counter.getAttribute('data-resolve-count')).toBe(before)
+  const expected=await page.locator('[data-transient-placement=gesture] ellipse').boundingBox();if(!expected)throw new Error('No transient paint')
+  await page.evaluate(()=>{
+    const value=window as unknown as {releaseSample?:{x?:number;y?:number;handoff:boolean;count:string|null}}
+    document.addEventListener('pointerup',()=>requestAnimationFrame(()=>{const shape=document.querySelector('[data-transient-placement=handoff] ellipse')?.getBoundingClientRect();value.releaseSample={x:shape?.x,y:shape?.y,handoff:!!shape,count:document.querySelector('.studio-paper-stack')?.getAttribute('data-resolve-count')??null}}),{once:true,capture:true})
+  })
+  await page.mouse.up();await page.keyboard.up('Alt')
+  const sample=await page.evaluate(()=>new Promise<{x?:number;y?:number;handoff:boolean;count:string|null}>(resolve=>{const value=window as unknown as {releaseSample?:{x?:number;y?:number;handoff:boolean;count:string|null}};const read=()=>{if(value.releaseSample)resolve(value.releaseSample);else requestAnimationFrame(read)};read()}))
+  expect(sample.handoff).toBe(true);expect(sample.count).toBe(before)
+  expect(sample.x).toBeCloseTo(expected.x,1);expect(sample.y).toBeCloseTo(expected.y,1)
+  await expect.poll(()=>counter.getAttribute('data-resolve-count')).toBe(String(Number(before)+1))
+  await expect(page.locator('[data-transient-placement=handoff]')).toHaveCount(0)
+  const painted=await page.locator('.studio-paper svg').first().locator('ellipse').boundingBox()
+  expect(painted!.x).toBeCloseTo(expected.x,1);expect(painted!.y).toBeCloseTo(expected.y,1)
+  await page.getByRole('button',{name:'Undo design change',exact:true}).click()
+  await expect(page.getByLabel('X offset (mm)',{exact:true})).toHaveValue('0')
+})
+test('empty canvas and Escape deselect; Escape first cancels an active gesture without changing the design',async({page})=>{
+  await studio(page)
+  const target=page.getByRole('button',{name:'Select Ellipse',exact:true}).first()
+  await target.focus();await page.keyboard.press('Enter');await page.keyboard.press('ArrowRight');await page.keyboard.press('Escape')
+  await expect(page.getByLabel('X offset (mm)',{exact:true})).toHaveValue('0')
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('region',{name:'Design properties'}).getByRole('heading',{name:'Canvas',exact:true})).toBeVisible()
+  await expect(page.getByRole('button',{name:'Resize Ellipse',exact:true})).toHaveCount(0)
+  await target.click()
+  const paper=page.locator('.studio-paper svg').first(),box=await paper.boundingBox();if(!box)throw new Error('No page')
+  await paper.click({position:{x:box.width-5,y:box.height-5}})
+  await expect(page.getByRole('region',{name:'Design properties'}).getByRole('heading',{name:'Canvas',exact:true})).toBeVisible()
+  await expect(page.getByRole('button',{name:'Select Ellipse',exact:true}).first()).toHaveAttribute('aria-pressed','false')
+  await mkdir('artifacts/milestone-3e1',{recursive:true})
+  await page.evaluate(()=>{scrollTo(0,0);document.querySelectorAll('.studio-layers,.studio-properties').forEach(element=>element.scrollTop=0)});await page.screenshot({path:'artifacts/milestone-3e1/canvas-deselected.png',fullPage:true})
+})
+test('successive compatible drags compose while resolution is pending and only the latest generation paints',async({page})=>{
+  await studio(page)
+  const target=page.getByRole('button',{name:'Select Ellipse',exact:true}).first();await target.scrollIntoViewIfNeeded()
+  const counter=page.locator('.studio-paper-stack'),before=await counter.getAttribute('data-resolve-count')
+  // Deliberately delay zero-delay continuations, including the preview task.
+  // This tests the pending handoff without changing production scheduling.
+  await page.evaluate(()=>{const native=window.setTimeout;(window as unknown as {restoreTimer:()=>void}).restoreTimer=()=>{window.setTimeout=native};window.setTimeout=((callback:TimerHandler,delay?:number,...args:unknown[])=>native(callback,delay===0?1000:delay,...args)) as typeof window.setTimeout})
+  await page.keyboard.down('Alt')
+  for(let n=0;n<2;n++){
+    const box=await target.boundingBox();if(!box)throw new Error('No ellipse')
+    await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.mouse.move(box.x+box.width/2+35,box.y+box.height/2+10,{steps:8})
+    await expect(page.locator('[data-transient-placement=gesture]')).toBeVisible();await page.mouse.up()
+    expect(await counter.getAttribute('data-resolve-count')).toBe(before)
+  }
+  await page.keyboard.up('Alt');await page.evaluate(()=>(window as unknown as {restoreTimer:()=>void}).restoreTimer())
+  const expected=await page.locator('[data-transient-placement=handoff] ellipse').boundingBox();if(!expected)throw new Error('No final handoff')
+  await expect.poll(()=>counter.getAttribute('data-resolve-count')).toBe(String(Number(before)+1))
+  const actual=await page.locator('.studio-paper svg').first().locator('ellipse').boundingBox();expect(actual!.x).toBeCloseTo(expected.x,1);expect(actual!.y).toBeCloseTo(expected.y,1)
+  await page.getByRole('button',{name:'Undo design change',exact:true}).click();await page.getByRole('button',{name:'Undo design change',exact:true}).click();await expect(page.getByLabel('X offset (mm)',{exact:true})).toHaveValue('0')
+})

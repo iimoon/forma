@@ -1,0 +1,21 @@
+.invoice-form .studio-field,
+.alert-surface .studio-field {
+  display: grid;
+  gap: .375rem;
+  margin-block: .75rem;
+  min-width: 0;
+  font-size: var(--text-body);
+}
+.invoice-form .studio-field input,
+.invoice-form .studio-field textarea,
+.invoice-form .studio-field select,
+.alert-surface .studio-field textarea {
+  min-height: 2.75rem;
+  width: 100%;
+  padding: .625rem .75rem;
+  color: var(--foreground);
+  background: var(--card);
+  border: 1px solid var(--input);
+  border-radius: var(--radius);
+}
+.invoice-form .studio-field textarea { min-height: 5rem; }

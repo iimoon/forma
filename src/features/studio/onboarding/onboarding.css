@@ -1,0 +1,29 @@
+.design-tour-overlay { position:fixed; inset:0; z-index:120; background:transparent; touch-action:none; }
+.design-tour-spotlight { position:fixed; z-index:121; pointer-events:none; border:2px solid var(--ring); border-radius:10px; box-shadow:0 0 0 9999px rgb(0 0 0 / .22); }
+.design-tour-card { position:fixed; z-index:122; width:min(340px,calc(100vw - 24px)); min-width:0; display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--border-strong); border-radius:12px; background:var(--popover); color:var(--popover-foreground); box-shadow:0 12px 32px -12px rgb(0 0 0 / .3); }
+.design-tour-card[data-unanchored=true] { left:50%; top:50%; transform:translate(-50%,-50%); max-height:calc(100dvh - 24px); }
+.design-tour-top { display:flex; align-items:center; justify-content:space-between; padding:4px 8px 0 20px; flex-shrink:0; }
+.design-tour-top>p { color:var(--muted-foreground); font-size:12px; font-variant-numeric:tabular-nums; }
+.design-tour-top>button { display:grid; place-items:center; width:44px; height:44px; border-radius:8px; flex-shrink:0; }
+.design-tour-top>button:hover { background:var(--accent); }
+.design-tour-copy { padding:0 20px 16px; overflow-y:auto; overscroll-behavior:contain; min-height:0; touch-action:pan-y; }
+.design-tour-copy>h2 { font:400 25px/1.12 var(--font-editorial); letter-spacing:-.02em; margin:4px 0 14px; text-wrap:balance; }
+.design-tour-copy>p { font-size:14px; line-height:1.6; }
+.design-tour-copy>.design-tour-note { font-size:11px; margin-top:14px; color:var(--muted-foreground); }
+.design-tour-copy>.design-tour-missing { padding-top:12px; color:var(--muted-foreground); font-size:12px; }
+.design-tour-footer { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:12px; border-top:1px solid var(--border); flex-shrink:0; }
+.design-tour-footer>div { display:flex; gap:8px; }
+.design-tour-footer .ui-button { min-width:44px; min-height:44px; padding-inline:12px; font-size:13px; }
+.design-tour-card :is(button,a) { touch-action:manipulation; }
+.design-tour-card :focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+.design-help-entry { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px; font-size:13px; color:var(--muted-foreground); }
+@media(max-width:639px) {
+ .design-tour-card { width:min(320px,calc(100vw - 24px)); }
+ .design-tour-top { padding-left:16px; }.design-tour-copy { padding-inline:16px; }
+ .design-tour-copy>h2 { font-size:23px; }.design-tour-copy>p { font-size:13px; }
+}
+@media(max-height:500px) {
+ .design-tour-top { min-height:44px; }
+ .design-tour-copy>h2 { font-size:20px; margin-bottom:10px; }
+ .design-tour-footer { padding:8px; }.design-tour-copy { padding-bottom:10px; }
+}

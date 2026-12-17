@@ -1,0 +1,16 @@
+.backup-page { max-inline-size: 72rem; }
+.backup-page p { max-inline-size: 68ch; }
+.backup-section { border-top: 1px solid var(--border); margin-block-start: var(--space-6); padding-block-start: var(--space-5); }
+.backup-section h2 { margin: 0 0 .5rem; font-size: 1.125rem; font-weight: 600; }
+.backup-section p { margin: .5rem 0 .875rem; }
+.backup-storage-value, .backup-review-summary dd { font-variant-numeric: tabular-nums; }
+.backup-section meter, .backup-progress progress { inline-size: min(100%, 25rem); accent-color: var(--primary); }
+.backup-progress { display: grid; gap: .5rem; justify-items: start; margin-block: 1rem; }
+.backup-dialog { max-block-size: calc(100dvh - 2rem); overflow: auto; }
+.backup-dialog p { margin-block: .75rem; }
+.backup-filename { overflow-wrap: anywhere; }
+.backup-review-summary { border-block: 1px solid var(--border); padding-block: .5rem; }
+.backup-review-summary > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-block: .2rem; }
+.backup-review-summary dd { margin: 0; }
+.backup-dialog .backup-destructive { background: var(--destructive); color: var(--destructive-foreground); }
+.backup-dialog .backup-destructive:hover { background: color-mix(in srgb, var(--destructive) 88%, var(--foreground)); }

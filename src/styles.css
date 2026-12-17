@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/shell.css";
+@import "./styles/theme.css";
+@import "./styles/loading.css";
+
+@font-face { font-family: 'Forma UI'; src: url('@fontsource/noto-sans/files/noto-sans-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Forma UI'; src: url('@fontsource/noto-sans/files/noto-sans-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+
+@layer base {
+  * { box-sizing: border-box; border-color: var(--border); }
+  html { color-scheme: light; scroll-padding-top: 6rem; }
+  body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-ui); font-size: var(--text-body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  button, input, select, textarea { font: inherit; }
+  button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :where(button, a, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+  :where(h1, h2, h3, p) { margin: 0; }
+  ::selection { background: var(--accent); color: var(--accent-foreground); }
+}
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+}

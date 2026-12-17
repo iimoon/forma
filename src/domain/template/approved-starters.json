@@ -1,0 +1,3817 @@
+{
+  "folio": {
+    "schemaVersion": 2,
+    "id": "direction-folio",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 119,
+          "yMm": 24,
+          "widthMm": 75,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 119,
+          "yMm": 34,
+          "widthMm": 75,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 16,
+          "yMm": 65,
+          "widthMm": 84,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 113,
+          "yMm": 65,
+          "widthMm": 81,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 16,
+          "yMm": 12,
+          "widthMm": 178,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items"
+          },
+          "xMm": 16,
+          "yMm": 10,
+          "widthMm": 77,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 16,
+          "yMm": 7,
+          "widthMm": 77,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 97,
+        "gapMm": 7,
+        "widthMm": 81,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#faf7ef"
+    },
+    "typography": {
+      "fontId": "lora-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.12,
+      "color": "#243c49"
+    },
+    "table": {
+      "descriptionFraction": 0.65,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 8,
+      "bodyFontSizePt": 10,
+      "totalFontSizePt": 29,
+      "cellPaddingMm": 2.1,
+      "minimumRowHeightMm": 10.5,
+      "headerFill": "#faf7ef",
+      "ruleColor": "#a1aba9",
+      "ruleThicknessMm": 0.18,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "end"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 8.3,
+          "lineHeight": 1.18,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.1,
+          "lineHeight": 1.1,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.1,
+          "lineHeight": 1.1,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "lora-latin-regular",
+          "fontSizePt": 8.3,
+          "lineHeight": 1.12,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8,
+          "lineHeight": 1.18,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#243c49"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "folio-title",
+        "name": "Invoice",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 17,
+        "width": {
+          "mode": "fixed",
+          "mm": 105
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 28
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Invoice",
+        "typography": {
+          "fontId": "lora-latin-regular",
+          "fontSizePt": 48,
+          "lineHeight": 1,
+          "color": "#243c49"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "folio-top-rule",
+        "name": "Masthead rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 55,
+        "width": {
+          "mode": "fixed",
+          "mm": 178
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#243c49"
+      },
+      {
+        "id": "folio-divider",
+        "name": "Billing divider",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "client",
+          "fragment": "first"
+        },
+        "xMm": -8,
+        "yMm": 0,
+        "width": {
+          "mode": "fixed",
+          "mm": 0.2
+        },
+        "height": {
+          "mode": "reference",
+          "ratio": 1,
+          "insetMm": 0
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#a1aba9"
+      },
+      {
+        "id": "folio-summary-rule",
+        "name": "Summary leading rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "notes",
+          "fragment": "first"
+        },
+        "xMm": 97,
+        "yMm": -3,
+        "width": {
+          "mode": "fixed",
+          "mm": 81
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#243c49"
+      },
+      {
+        "id": "folio-footer-rule",
+        "name": "Footer rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 274,
+        "width": {
+          "mode": "fixed",
+          "mm": 178
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.2
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#a1aba9"
+      },
+      {
+        "id": "folio-footer",
+        "name": "Thank you for your business.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 277,
+        "width": {
+          "mode": "fixed",
+          "mm": 140
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 7
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Thank you for your business.",
+        "typography": {
+          "fontId": "lora-latin-italic",
+          "fontSizePt": 7.5,
+          "lineHeight": 1,
+          "color": "#243c49"
+        },
+        "alignment": "start"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#faf7ef"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#243c49"
+      },
+      {
+        "id": "paint-2",
+        "name": "Rules",
+        "color": "#a1aba9"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:folio-title:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:folio-top-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:folio-divider:fill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "decoration:folio-summary-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:folio-footer-rule:fill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "decoration:folio-footer:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "obsidian": {
+    "schemaVersion": 2,
+    "id": "proposal-obsidian",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 82,
+          "yMm": 73,
+          "widthMm": 112,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "seller"
+          },
+          "xMm": 16,
+          "yMm": 10,
+          "widthMm": 54,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 16,
+          "yMm": 20,
+          "widthMm": 54,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "dates"
+          },
+          "xMm": 16,
+          "yMm": 18,
+          "widthMm": 54,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "identity"
+          },
+          "xMm": 82,
+          "yMm": 14,
+          "widthMm": 112,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 16,
+          "yMm": 10,
+          "widthMm": 54,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 16,
+          "yMm": 8,
+          "widthMm": 54,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 0,
+        "gapMm": 5,
+        "widthMm": 112,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#ffffff"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.1,
+      "color": "#182333"
+    },
+    "table": {
+      "descriptionFraction": 0.52,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 7.5,
+      "bodyFontSizePt": 8.8,
+      "totalFontSizePt": 29,
+      "cellPaddingMm": 1.7,
+      "minimumRowHeightMm": 9.4,
+      "headerFill": "#edf0f4",
+      "ruleColor": "#aeb8c5",
+      "ruleThicknessMm": 0.16,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "start"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.2,
+          "lineHeight": 1.1,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.1,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.4,
+          "lineHeight": 1.12,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.4,
+          "lineHeight": 1.12,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.8,
+          "lineHeight": 1.12,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.4,
+          "lineHeight": 1.12,
+          "color": "#182333"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "obsidian-masthead",
+        "name": "Dark statement masthead",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 82,
+        "yMm": 16,
+        "width": {
+          "mode": "fixed",
+          "mm": 112
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 42
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#182333"
+      },
+      {
+        "id": "obsidian-title",
+        "name": "INVOICE",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 90,
+        "yMm": 25,
+        "width": {
+          "mode": "fixed",
+          "mm": 96
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 25
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "INVOICE",
+        "typography": {
+          "fontId": "noto-sans-latin-bold",
+          "fontSizePt": 40,
+          "lineHeight": 1,
+          "color": "#f5f7fa"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "obsidian-masthead-foot",
+        "name": "Masthead baseline",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 82,
+        "yMm": 64,
+        "width": {
+          "mode": "fixed",
+          "mm": 112
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.5
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#182333"
+      },
+      {
+        "id": "obsidian-footer",
+        "name": "Footer rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 275,
+        "width": {
+          "mode": "fixed",
+          "mm": 178
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.6
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#182333"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#ffffff"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#182333"
+      },
+      {
+        "id": "paint-2",
+        "name": "Table header",
+        "color": "#edf0f4"
+      },
+      {
+        "id": "paint-3",
+        "name": "Rules",
+        "color": "#aeb8c5"
+      },
+      {
+        "id": "paint-4",
+        "name": "Reverse ink",
+        "color": "#f5f7fa"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:obsidian-masthead:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:obsidian-title:text",
+        "tokenId": "paint-4"
+      },
+      {
+        "slot": "decoration:obsidian-masthead-foot:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:obsidian-footer:fill",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "cobalt": {
+    "schemaVersion": 2,
+    "id": "proposal-cobalt",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 68,
+          "yMm": 14,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "identity"
+          },
+          "xMm": 68,
+          "yMm": 10,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 116,
+          "yMm": 20,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 68,
+          "yMm": 20,
+          "widthMm": 40,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "dates"
+          },
+          "xMm": 68,
+          "yMm": 16,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 18,
+          "yMm": 218,
+          "widthMm": 38,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 18,
+          "yMm": 6,
+          "widthMm": 38,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 0,
+        "gapMm": 5,
+        "widthMm": 126,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#ffffff"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.1,
+      "color": "#202936"
+    },
+    "table": {
+      "descriptionFraction": 0.58,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 7.3,
+      "bodyFontSizePt": 8.8,
+      "totalFontSizePt": 36,
+      "cellPaddingMm": 1.8,
+      "minimumRowHeightMm": 9.3,
+      "headerFill": "#edf2ff",
+      "ruleColor": "#a4b8ef",
+      "ruleThicknessMm": 0.15,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "start"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.2,
+          "lineHeight": 1.1,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.4,
+          "lineHeight": 1.1,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.2,
+          "lineHeight": 1.12,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.1,
+          "color": "#20242C"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.8,
+          "lineHeight": 1.12,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.4,
+          "lineHeight": 1.12,
+          "color": "#202936"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "cobalt-title",
+        "name": "INVOICE",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": -21,
+        "yMm": 123,
+        "width": {
+          "mode": "fixed",
+          "mm": 108
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 26
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "rotation": -90,
+        "kind": "text",
+        "text": "INVOICE",
+        "typography": {
+          "fontId": "noto-sans-latin-bold",
+          "fontSizePt": 48,
+          "lineHeight": 1,
+          "color": "#1947e6"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "cobalt-body-rule",
+        "name": "Editorial baseline",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "dates",
+          "fragment": "first"
+        },
+        "xMm": 0,
+        "yMm": 9,
+        "width": {
+          "mode": "fixed",
+          "mm": 126
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.9
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#1947e6"
+      },
+      {
+        "id": "cobalt-footer",
+        "name": "Thank you for the collaboration.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 68,
+        "yMm": 277,
+        "width": {
+          "mode": "fixed",
+          "mm": 126
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 4
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Thank you for the collaboration.",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7,
+          "lineHeight": 1,
+          "color": "#1947e6"
+        },
+        "alignment": "start"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#ffffff"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#202936"
+      },
+      {
+        "id": "paint-2",
+        "name": "Table header",
+        "color": "#edf2ff"
+      },
+      {
+        "id": "paint-3",
+        "name": "Rules",
+        "color": "#a4b8ef"
+      },
+      {
+        "id": "paint-4",
+        "name": "Cobalt",
+        "color": "#1947e6"
+      },
+      {
+        "id": "paint-table-ink",
+        "name": "Table ink",
+        "color": "#20242C"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-table-ink"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:cobalt-title:text",
+        "tokenId": "paint-4"
+      },
+      {
+        "slot": "decoration:cobalt-body-rule:fill",
+        "tokenId": "paint-4"
+      },
+      {
+        "slot": "decoration:cobalt-footer:text",
+        "tokenId": "paint-4"
+      }
+    ]
+  },
+  "maison": {
+    "schemaVersion": 2,
+    "id": "proposal-maison",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 116,
+          "yMm": 89,
+          "widthMm": 74,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 116,
+          "yMm": 101,
+          "widthMm": 74,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 20,
+          "yMm": 42,
+          "widthMm": 170,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 20,
+          "yMm": 89,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 20,
+          "yMm": 12,
+          "widthMm": 170,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items"
+          },
+          "xMm": 20,
+          "yMm": 9,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 20,
+          "yMm": 7,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 96,
+        "gapMm": 6,
+        "widthMm": 74,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#fffdf9"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.1,
+      "color": "#632a40"
+    },
+    "table": {
+      "descriptionFraction": 0.6,
+      "quantityFraction": 0.14,
+      "headerFontSizePt": 7.1,
+      "bodyFontSizePt": 8.8,
+      "totalFontSizePt": 24,
+      "cellPaddingMm": 1.8,
+      "minimumRowHeightMm": 8.8,
+      "headerFill": "#f3e7ec",
+      "ruleColor": "#b3909e",
+      "ruleThicknessMm": 0.15,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "start"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "end",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.2,
+          "lineHeight": 1.1,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "end",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "center",
+        "typography": {
+          "fontId": "lora-latin-regular",
+          "fontSizePt": 9.5,
+          "lineHeight": 1.1,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.5,
+          "lineHeight": 1.14,
+          "color": "#4d3540"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "lora-latin-regular",
+          "fontSizePt": 9,
+          "lineHeight": 1.1,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.8,
+          "lineHeight": 1.12,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.4,
+          "lineHeight": 1.12,
+          "color": "#632a40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "maison-top-rule",
+        "name": "Letterhead rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 89,
+        "yMm": 16,
+        "width": {
+          "mode": "fixed",
+          "mm": 32
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.3
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#632a40"
+      },
+      {
+        "id": "maison-title",
+        "name": "Invoice",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 20,
+        "yMm": 20,
+        "width": {
+          "mode": "fixed",
+          "mm": 170
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 20
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Invoice",
+        "typography": {
+          "fontId": "lora-latin-italic",
+          "fontSizePt": 30,
+          "lineHeight": 1,
+          "color": "#632a40"
+        },
+        "alignment": "center"
+      },
+      {
+        "id": "maison-letterhead-rule",
+        "name": "Letterhead baseline",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 20,
+        "yMm": 80,
+        "width": {
+          "mode": "fixed",
+          "mm": 170
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#632a40"
+      },
+      {
+        "id": "maison-footer-rule",
+        "name": "Footer rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 89,
+        "yMm": 272,
+        "width": {
+          "mode": "fixed",
+          "mm": 32
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#632a40"
+      },
+      {
+        "id": "maison-footer-copy",
+        "name": "Thank you for your business.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 20,
+        "yMm": 276,
+        "width": {
+          "mode": "fixed",
+          "mm": 170
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 5
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Thank you for your business.",
+        "typography": {
+          "fontId": "lora-latin-italic",
+          "fontSizePt": 7.5,
+          "lineHeight": 1,
+          "color": "#632a40"
+        },
+        "alignment": "center"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#fffdf9"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#632a40"
+      },
+      {
+        "id": "paint-2",
+        "name": "Table header",
+        "color": "#f3e7ec"
+      },
+      {
+        "id": "paint-3",
+        "name": "Rules",
+        "color": "#b3909e"
+      },
+      {
+        "id": "paint-4",
+        "name": "Secondary ink",
+        "color": "#4d3540"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-4"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:maison-top-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:maison-title:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:maison-letterhead-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:maison-footer-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:maison-footer-copy:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "signal": {
+    "schemaVersion": 2,
+    "id": "direction-signal",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 28,
+          "yMm": 50,
+          "widthMm": 80,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 121,
+          "yMm": 51,
+          "widthMm": 73,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 28,
+          "yMm": 72,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 121,
+          "yMm": 79,
+          "widthMm": 73,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 28,
+          "yMm": 13,
+          "widthMm": 166,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items"
+          },
+          "xMm": 139,
+          "yMm": 9,
+          "widthMm": 55,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 139,
+          "yMm": 7,
+          "widthMm": 55,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 0,
+        "gapMm": 6,
+        "widthMm": 101,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#fffdf8"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.12,
+      "color": "#202321"
+    },
+    "table": {
+      "descriptionFraction": 0.59,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 7.8,
+      "bodyFontSizePt": 9.1,
+      "totalFontSizePt": 32,
+      "cellPaddingMm": 2.3,
+      "minimumRowHeightMm": 10,
+      "headerFill": "#ff8a50",
+      "ruleColor": "#303732",
+      "ruleThicknessMm": 0.22,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "end"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.18,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.1,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.1,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.3,
+          "lineHeight": 1.18,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8,
+          "lineHeight": 1.18,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#202321"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "signal-spine",
+        "name": "Orange alignment spine",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 17,
+        "width": {
+          "mode": "fixed",
+          "mm": 5.5
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 263
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#ff8a50"
+      },
+      {
+        "id": "signal-title",
+        "name": "INVOICE",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 28,
+        "yMm": 17,
+        "width": {
+          "mode": "fixed",
+          "mm": 166
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 28
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "INVOICE",
+        "typography": {
+          "fontId": "noto-sans-latin-bold",
+          "fontSizePt": 44,
+          "lineHeight": 1,
+          "color": "#202321"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "signal-heading-rule",
+        "name": "Masthead rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 28,
+        "yMm": 62,
+        "width": {
+          "mode": "fixed",
+          "mm": 166
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.55
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#202321"
+      },
+      {
+        "id": "signal-footer-rule",
+        "name": "Footer rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 28,
+        "yMm": 273,
+        "width": {
+          "mode": "fixed",
+          "mm": 166
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.3
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#202321"
+      },
+      {
+        "id": "signal-footer-copy",
+        "name": "Thank you for working with us.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 28,
+        "yMm": 277,
+        "width": {
+          "mode": "fixed",
+          "mm": 166
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 4
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Thank you for working with us.",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 7,
+          "lineHeight": 1,
+          "color": "#202321"
+        },
+        "alignment": "start"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#fffdf8"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#202321"
+      },
+      {
+        "id": "paint-2",
+        "name": "Orange",
+        "color": "#ff8a50"
+      },
+      {
+        "id": "paint-3",
+        "name": "Rules",
+        "color": "#303732"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:signal-spine:fill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "decoration:signal-title:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:signal-heading-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:signal-footer-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:signal-footer-copy:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "moss": {
+    "schemaVersion": 2,
+    "id": "direction-moss",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 20,
+          "yMm": 54,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 112,
+          "yMm": 55,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 20,
+          "yMm": 72,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 112,
+          "yMm": 72,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 20,
+          "yMm": 13,
+          "widthMm": 170,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items"
+          },
+          "xMm": 112,
+          "yMm": 9,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 112,
+          "yMm": 7,
+          "widthMm": 78,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 0,
+        "gapMm": 6,
+        "widthMm": 82,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#f8f6ef"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.12,
+      "color": "#293629"
+    },
+    "table": {
+      "descriptionFraction": 0.62,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 7.8,
+      "bodyFontSizePt": 9,
+      "totalFontSizePt": 26,
+      "cellPaddingMm": 2.2,
+      "minimumRowHeightMm": 10,
+      "headerFill": "#e6ebdc",
+      "ruleColor": "#809375",
+      "ruleThicknessMm": 0.16,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "end"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9,
+          "lineHeight": 1.18,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.2,
+          "lineHeight": 1.1,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.2,
+          "lineHeight": 1.1,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.3,
+          "lineHeight": 1.12,
+          "color": "#3b5b40"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8,
+          "lineHeight": 1.18,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#293629"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "moss-masthead",
+        "name": "Sage masthead",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 20,
+        "yMm": 17,
+        "width": {
+          "mode": "fixed",
+          "mm": 170
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 30
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#d6d9bd",
+        "cornerRadiusMm": 1.5
+      },
+      {
+        "id": "moss-title",
+        "name": "Invoice",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 25,
+        "yMm": 19,
+        "width": {
+          "mode": "fixed",
+          "mm": 160
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 25
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Invoice",
+        "typography": {
+          "fontId": "noto-sans-latin-bold",
+          "fontSizePt": 34,
+          "lineHeight": 1,
+          "color": "#293629"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "moss-summary-divider",
+        "name": "Summary and notes divider",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "notes",
+          "fragment": "first"
+        },
+        "xMm": -8,
+        "yMm": 0,
+        "width": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "height": {
+          "mode": "reference",
+          "ratio": 1,
+          "insetMm": 0
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#809375"
+      },
+      {
+        "id": "moss-footer-band",
+        "name": "Sage footer",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 20,
+        "yMm": 272,
+        "width": {
+          "mode": "fixed",
+          "mm": 170
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 8
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#d6d9bd"
+      },
+      {
+        "id": "moss-footer-copy",
+        "name": "Made with care. Thank you.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 64,
+        "yMm": 274,
+        "width": {
+          "mode": "fixed",
+          "mm": 112
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 5
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Made with care. Thank you.",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 7.8,
+          "lineHeight": 1,
+          "color": "#293629"
+        },
+        "alignment": "start"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#f8f6ef"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#293629"
+      },
+      {
+        "id": "paint-2",
+        "name": "Table header",
+        "color": "#e6ebdc"
+      },
+      {
+        "id": "paint-3",
+        "name": "Rules",
+        "color": "#809375"
+      },
+      {
+        "id": "paint-4",
+        "name": "Forest",
+        "color": "#3b5b40"
+      },
+      {
+        "id": "paint-5",
+        "name": "Sage",
+        "color": "#d6d9bd"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-4"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:moss-masthead:fill",
+        "tokenId": "paint-5"
+      },
+      {
+        "slot": "decoration:moss-title:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:moss-summary-divider:fill",
+        "tokenId": "paint-3"
+      },
+      {
+        "slot": "decoration:moss-footer-band:fill",
+        "tokenId": "paint-5"
+      },
+      {
+        "slot": "decoration:moss-footer-copy:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "grid": {
+    "schemaVersion": 2,
+    "id": "direction-grid",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 130,
+          "yMm": 22,
+          "widthMm": 64,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 68,
+          "yMm": 86,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 16,
+          "yMm": 54,
+          "widthMm": 40,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 68,
+          "yMm": 54,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "dates"
+          },
+          "xMm": 68,
+          "yMm": 11,
+          "widthMm": 126,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items:totals"
+          },
+          "xMm": 68,
+          "yMm": 10,
+          "widthMm": 62,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items:totals"
+          },
+          "xMm": 138,
+          "yMm": 10,
+          "widthMm": 56,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 0,
+        "gapMm": 5,
+        "widthMm": 126,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#ffffff"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.12,
+      "color": "#252b2d"
+    },
+    "table": {
+      "descriptionFraction": 0.59,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 7.6,
+      "bodyFontSizePt": 8.4,
+      "totalFontSizePt": 30,
+      "cellPaddingMm": 1.9,
+      "minimumRowHeightMm": 8.2,
+      "headerFill": "#ffffff",
+      "ruleColor": "#a1aaa9",
+      "ruleThicknessMm": 0.15,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "end"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 8.4,
+          "lineHeight": 1.18,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 8,
+          "lineHeight": 1.13,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 9.1,
+          "lineHeight": 1.1,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 8.3,
+          "lineHeight": 1.05,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8,
+          "lineHeight": 1.18,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.5,
+          "lineHeight": 1.18,
+          "color": "#252b2d"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [
+      {
+        "id": "grid-title",
+        "name": "INVOICE",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 18,
+        "width": {
+          "mode": "fixed",
+          "mm": 110
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 24
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "INVOICE",
+        "typography": {
+          "fontId": "noto-sans-latin-bold",
+          "fontSizePt": 32,
+          "lineHeight": 1,
+          "color": "#252b2d"
+        },
+        "alignment": "start"
+      },
+      {
+        "id": "grid-masthead-rule",
+        "name": "Masthead datum",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "first",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 45,
+        "width": {
+          "mode": "fixed",
+          "mm": 178
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.8
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#252b2d"
+      },
+      {
+        "id": "grid-vertical-datum",
+        "name": "Grid datum",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 62,
+        "yMm": 49,
+        "width": {
+          "mode": "fixed",
+          "mm": 0.3
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 222
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#252b2d"
+      },
+      {
+        "id": "grid-table-rule",
+        "name": "Table leading rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "items",
+          "fragment": "first"
+        },
+        "xMm": 0,
+        "yMm": 0,
+        "width": {
+          "mode": "fixed",
+          "mm": 126
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.4
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#252b2d"
+      },
+      {
+        "id": "grid-column-description",
+        "name": "description column rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "items",
+          "fragment": "first"
+        },
+        "xMm": 74.33999999999999,
+        "yMm": 0,
+        "width": {
+          "mode": "fixed",
+          "mm": 0.15
+        },
+        "height": {
+          "mode": "reference",
+          "ratio": 1,
+          "insetMm": 0
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "divider",
+        "color": "#a1aaa9",
+        "thicknessMm": 0.15,
+        "orientation": "vertical"
+      },
+      {
+        "id": "grid-column-quantity",
+        "name": "quantity column rule",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "section",
+          "sectionId": "items",
+          "fragment": "first"
+        },
+        "xMm": 89.46,
+        "yMm": 0,
+        "width": {
+          "mode": "fixed",
+          "mm": 0.15
+        },
+        "height": {
+          "mode": "reference",
+          "ratio": 1,
+          "insetMm": 0
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "divider",
+        "color": "#a1aaa9",
+        "thicknessMm": 0.15,
+        "orientation": "vertical"
+      },
+      {
+        "id": "grid-footer",
+        "name": "Footer datum",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 16,
+        "yMm": 273,
+        "width": {
+          "mode": "fixed",
+          "mm": 178
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 0.25
+        },
+        "layer": "background",
+        "zIndex": 0,
+        "kind": "rectangle",
+        "fill": "#252b2d"
+      },
+      {
+        "id": "grid-footer-copy",
+        "name": "Please retain this invoice for your records.",
+        "visible": true,
+        "locked": false,
+        "anchor": {
+          "kind": "page",
+          "scope": "all",
+          "referenceBox": "page"
+        },
+        "xMm": 68,
+        "yMm": 277,
+        "width": {
+          "mode": "fixed",
+          "mm": 126
+        },
+        "height": {
+          "mode": "fixed",
+          "mm": 4
+        },
+        "layer": "foreground",
+        "zIndex": 1,
+        "kind": "text",
+        "text": "Please retain this invoice for your records.",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7,
+          "lineHeight": 1,
+          "color": "#252b2d"
+        },
+        "alignment": "start"
+      }
+    ],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#ffffff"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#252b2d"
+      },
+      {
+        "id": "paint-2",
+        "name": "Rules",
+        "color": "#a1aaa9"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-title:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-masthead-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-vertical-datum:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-table-rule:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-column-description:color",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "decoration:grid-column-quantity:color",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "decoration:grid-footer:fill",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "decoration:grid-footer-copy:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  },
+  "mono": {
+    "schemaVersion": 2,
+    "id": "proposal-mono",
+    "layoutPreset": "flow-v2",
+    "layout": {
+      "version": 1,
+      "mode": "freeform",
+      "frames": {
+        "identity": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 18,
+          "yMm": 18,
+          "widthMm": 95,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "dates": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 118,
+          "yMm": 21,
+          "widthMm": 74,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "seller": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 18,
+          "yMm": 40,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "client": {
+          "anchor": {
+            "kind": "page",
+            "index": 0
+          },
+          "xMm": 112,
+          "yMm": 40,
+          "widthMm": 80,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "items": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "client"
+          },
+          "xMm": 18,
+          "yMm": 10,
+          "widthMm": 174,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "notes": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "items"
+          },
+          "xMm": 18,
+          "yMm": 8,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        },
+        "payment": {
+          "anchor": {
+            "kind": "after",
+            "sectionId": "notes"
+          },
+          "xMm": 18,
+          "yMm": 6,
+          "widthMm": 79,
+          "continuation": {
+            "topMm": 22,
+            "bottomMm": 264
+          }
+        }
+      },
+      "totals": {
+        "xMm": 94,
+        "gapMm": 4,
+        "widthMm": 80,
+        "alignment": "start"
+      }
+    },
+    "page": {
+      "size": "A4",
+      "widthMm": 210,
+      "heightMm": 297,
+      "margins": {
+        "top": 16,
+        "right": 16,
+        "bottom": 16,
+        "left": 16
+      },
+      "background": "#ffffff"
+    },
+    "typography": {
+      "fontId": "noto-sans-latin-regular",
+      "fontSizePt": 9,
+      "lineHeight": 1.1,
+      "color": "#202020"
+    },
+    "table": {
+      "descriptionFraction": 0.65,
+      "quantityFraction": 0.12,
+      "headerFontSizePt": 6.8,
+      "bodyFontSizePt": 8.2,
+      "totalFontSizePt": 17,
+      "cellPaddingMm": 1.3,
+      "minimumRowHeightMm": 7.2,
+      "headerFill": "#ffffff",
+      "ruleColor": "#b9b9b9",
+      "ruleThicknessMm": 0.12,
+      "amountAlignment": "end",
+      "repeatHeader": true,
+      "totalLabelAlignment": "start"
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "kind": "identity",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 16,
+          "lineHeight": 1.05,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "dates",
+        "kind": "dates",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "seller",
+        "kind": "seller",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-semibold",
+          "fontSizePt": 8.5,
+          "lineHeight": 1.08,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "client",
+        "kind": "client",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.5,
+          "lineHeight": 1.08,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "items",
+        "kind": "items-totals",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 8.4,
+          "lineHeight": 1.04,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "notes",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      },
+      {
+        "id": "payment",
+        "kind": "payment",
+        "visible": true,
+        "alignment": "start",
+        "typography": {
+          "fontId": "noto-sans-latin-regular",
+          "fontSizePt": 7.3,
+          "lineHeight": 1.12,
+          "color": "#202020"
+        },
+        "spacing": {
+          "beforeMm": 0,
+          "afterMm": 0,
+          "insetMm": 0
+        }
+      }
+    ],
+    "decorations": [],
+    "palette": [
+      {
+        "id": "paint-0",
+        "name": "Paper",
+        "color": "#ffffff"
+      },
+      {
+        "id": "paint-1",
+        "name": "Ink",
+        "color": "#202020"
+      },
+      {
+        "id": "paint-2",
+        "name": "Rules",
+        "color": "#b9b9b9"
+      }
+    ],
+    "colorLinks": [
+      {
+        "slot": "page.background",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "typography.color",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "table.headerFill",
+        "tokenId": "paint-0"
+      },
+      {
+        "slot": "table.ruleColor",
+        "tokenId": "paint-2"
+      },
+      {
+        "slot": "section:identity:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:dates:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:seller:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:client:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:items:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:notes:text",
+        "tokenId": "paint-1"
+      },
+      {
+        "slot": "section:payment:text",
+        "tokenId": "paint-1"
+      }
+    ]
+  }
+}

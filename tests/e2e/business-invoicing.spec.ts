@@ -1,0 +1,117 @@
+import { expect, test } from '@playwright/test'
+import { readFile } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
+import { realDraft } from '../fixtures/real-invoices'
+
+test('profiles, financial controls and exact issued PDFs survive void and replacement offline', async ({ page, context }) => {
+  await page.goto('/app/contacts')
+  await page.getByLabel('Contact name', { exact: true }).fill('North Business')
+  await page.getByLabel('Address', { exact: true }).fill('25 Garden Street')
+  await page.getByRole('button', { name: 'Save contact', exact: true }).click()
+  await page.getByRole('button', { name: 'Use North Business by default', exact: true }).click()
+  await expect(page.getByText('Default business saved locally.', { exact: true })).toBeVisible()
+  await page.goto('/app/invoices/new')
+  await page.getByRole('button', { name: 'Create local draft', exact: true }).click()
+  await expect(page.getByLabel('Seller name (required)', { exact: true })).toHaveValue('North Business')
+  await page.getByLabel('Client name (required)', { exact: true }).fill('Historical Client')
+  await page.getByLabel('Due date (required)', { exact: true }).fill('2026-12-20')
+  await page.getByRole('button', { name: 'Add line item', exact: true }).click()
+  await page.getByLabel('Description 1', { exact: false }).fill('Services')
+  await page.getByLabel('Unit price 1 (USD)', { exact: false }).fill('100.05')
+  await page.getByRole('combobox', { name: 'Discount', exact: true }).selectOption('percent')
+  await page.getByLabel('Discount value', { exact: true }).fill('10')
+  await page.getByLabel('Tax label', { exact: true }).fill('GST')
+  await page.getByLabel('Tax rate (%)', { exact: true }).fill('7.5')
+  await expect(page.locator('.invoice-preview-total')).toContainText('USD 96.79')
+  await page.getByRole('combobox', { name: 'Currency', exact: true }).selectOption('JPY')
+  await expect(page.getByRole('alertdialog')).toContainText('No exchange rate')
+  await page.getByRole('button', { name: 'Change currency', exact: true }).click()
+  await expect(page.locator('.invoice-form')).toContainText('up to 0 decimal places')
+  await page.getByRole('combobox', { name: 'Currency', exact: true }).selectOption('USD')
+  await page.getByRole('button', { name: 'Change currency', exact: true }).click()
+  await expect(page.locator('.invoice-save-status')).toHaveText('Saved locally')
+  const editUrl = page.url()
+  await page.getByRole('button', { name: 'Issue invoice', exact: true }).click()
+  const dialog = page.getByRole('alertdialog')
+  await expect(dialog.getByRole('link', { name: 'Open reviewed PDF' })).toBeVisible()
+  const confirm = dialog.getByRole('button', { name: 'Confirm issuance' })
+  await expect(confirm).toBeDisabled()
+  await expect(dialog.locator('ul:empty')).toHaveCount(0)
+  for (const colorScheme of ['light', 'dark'] as const) {
+    await page.emulateMedia({ colorScheme })
+    for (const width of [1440, 390, 320]) {
+      await page.setViewportSize({ width, height: 900 })
+      const spacing = await dialog.locator('label').evaluate(label => {
+        const checkbox = label.querySelector('input')!.getBoundingClientRect()
+        const text = label.querySelector('span')!.getBoundingClientRect()
+        const link = label.parentElement!.querySelector('a')!.getBoundingClientRect()
+        return { checkboxGap: text.left - checkbox.right, reviewGap: label.getBoundingClientRect().top - link.bottom, textRight: text.right }
+      })
+      expect(spacing.checkboxGap).toBeGreaterThanOrEqual(8)
+      expect(spacing.textRight).toBeLessThan(width)
+      if (await dialog.getByRole('list').count() === 0) expect(spacing.reviewGap).toBeLessThanOrEqual(20)
+      await page.screenshot({ path: `artifacts/issue-dialog-gap/${colorScheme}-${width}.png` })
+    }
+  }
+  await page.emulateMedia({ colorScheme: 'light' })
+  await page.setViewportSize({ width: 1440, height: 1000 })
+  const reviewedUrl = await dialog.getByRole('link', { name: 'Open reviewed PDF' }).getAttribute('href')
+  if (!reviewedUrl) throw new Error('Missing reviewed PDF')
+  const reviewedHash = await page.evaluate(async url => {
+    const bytes = await (await fetch(url)).arrayBuffer()
+    return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)), byte => byte.toString(16).padStart(2, '0')).join('')
+  }, reviewedUrl)
+  await dialog.getByRole('checkbox').focus()
+  await page.keyboard.press('Space')
+  await expect(dialog.getByRole('checkbox')).toBeChecked()
+  await expect(confirm).toBeEnabled()
+  await dialog.getByRole('button', { name: 'Confirm issuance' }).click()
+  await expect(page).toHaveURL(/\/app\/invoices\/[^/]+$/)
+  await expect(page.getByText('PDF integrity verified', { exact: false })).toBeVisible()
+  const download = page.waitForEvent('download')
+  await page.getByRole('link', { name: 'Download archived PDF' }).click()
+  const path = await (await download).path()
+  if (!path) throw new Error('Missing download')
+  const hash = createHash('sha256').update(await readFile(path)).digest('hex')
+  expect(hash).toBe(reviewedHash)
+  await expect(page.getByText(hash, { exact: true })).toBeVisible()
+  await page.goto(editUrl)
+  await expect(page).toHaveURL(/\/app\/invoices\/[^/]+$/)
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByText(hash, { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Void invoice', exact: true }).click()
+  await page.getByLabel('Void reason').fill('Correction requested')
+  await page.getByRole('button', { name: 'Confirm void', exact: true }).click()
+  await page.getByRole('button', { name: 'Create replacement draft', exact: true }).click()
+  await expect(page).toHaveURL(/\/edit$/)
+  expect(page.url()).not.toBe(editUrl)
+  await expect(page.getByLabel('Client name (required)', { exact: true })).toHaveValue('Historical Client')
+})
+
+test('legacy USD invoices issue their reviewed PDF without upgrading financial semantics', async ({ page }) => {
+  await page.goto('/app/invoices/new')
+  await page.getByRole('button', { name: 'Create local draft', exact: true }).click()
+  await expect(page.locator('.invoice-save-status')).toHaveText('Saved locally')
+  const legacy = realDraft()
+  await page.evaluate(legacy => new Promise<void>((resolve, reject) => {
+    const open = indexedDB.open('forma-invoices')
+    open.onerror = () => reject(open.error)
+    open.onsuccess = () => {
+      const db = open.result, tx = db.transaction('invoices', 'readwrite'), store = tx.objectStore('invoices'), read = store.getAll()
+      read.onsuccess = () => {
+        const current = read.result[0] as { id: string; invoiceNumber: string; invoiceNumberKey: string }
+        store.put({ ...legacy, id: current.id, invoiceNumber: current.invoiceNumber, invoiceNumberKey: current.invoiceNumberKey })
+      }
+      tx.oncomplete = () => { db.close(); resolve() }; tx.onabort = () => { db.close(); reject(tx.error) }
+    }
+  }), legacy)
+  await page.reload()
+  await expect(page.locator('.invoice-preview-total')).toContainText('$106.24')
+  await page.getByRole('button', { name: 'Issue invoice', exact: true }).click()
+  await page.getByRole('alertdialog').getByRole('checkbox').check()
+  await page.getByRole('button', { name: 'Confirm issuance', exact: true }).click()
+  await expect(page).toHaveURL(/\/app\/invoices\/[^/]+$/)
+  await expect(page.getByText('usd-line-half-up-v1', { exact: true })).toBeVisible()
+})

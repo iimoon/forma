@@ -1,0 +1,39 @@
+/* Application chrome only. Printed SVG primitives retain their own literal paint. */
+.selection-surface { background:var(--background); padding:var(--space-3); border-radius:var(--radius-app-panel); }
+.selection-surface .studio-canvas { background:var(--canvas); }
+.selection-surface :is(.studio-canvas h2,.studio-properties h2,.studio-layers h2,.studio-layers h3) { color:var(--foreground); }
+.selection-surface :is(input,textarea,select) { color-scheme:inherit; }
+.selection-surface .canvas-main-toolbar { border:0; background:var(--surface); }
+.selection-surface .studio-title { color:var(--foreground); }
+.canvas-viewport { background:var(--canvas); }
+.canvas-camera-toolbar { position:sticky; top:0; z-index:5; padding:var(--space-2); background:var(--card); }
+.canvas-camera-toolbar button { color:var(--foreground); }
+.canvas-camera-toolbar button:hover { background:var(--secondary); }
+.canvas-camera-toolbar button:focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+.canvas-viewport:is([data-immersive=true],:fullscreen) { background:var(--canvas); padding:var(--space-3); display:flex; flex-direction:column; }
+.canvas-viewport[data-immersive=true] { position:fixed; inset:0; z-index:80; }
+.canvas-viewport:is([data-immersive=true],:fullscreen) .canvas-camera { flex:1; height:auto !important; min-height:0 !important; }
+.canvas-viewport[data-immersive=true] .canvas-camera-toolbar { flex-shrink:0; }
+.canvas-camera { scroll-behavior:auto; overflow-anchor:none; }
+.canvas-camera-content { overflow-anchor:none; }
+.canvas-camera :is(.studio-paper,.invoice-paper) { color-scheme:light; color:#252525; }
+.canvas-inline-editor { color-scheme:light; background:#fbfaf7; }
+.canvas-inline-editor textarea { color-scheme:light; }
+.font-style-controls { display:flex; flex-wrap:wrap; gap:var(--space-2); }
+.font-style-controls button { display:inline-flex; align-items:center; justify-content:center; min-width:40px; min-height:40px; padding:0; border:1px solid var(--border); border-radius:var(--radius); background:var(--surface); }
+.font-style-controls button[aria-pressed=true] { background:var(--accent); color:var(--accent-foreground); border-color:var(--sage); }
+.font-style-controls button:focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+
+.canvas-viewport[popover] { display:block; position:relative; inset:auto; margin:0; border:0; width:auto; padding:0; }
+.canvas-viewport[popover][data-immersive=true] { position:fixed; inset:0; width:100vw; height:100dvh; padding:var(--space-3); }
+
+.canvas-viewport[popover]:is([data-immersive=true],:fullscreen) {display:flex;}
+.canvas-viewport:is([data-immersive=true],:fullscreen) .canvas-camera-toolbar {max-height:45dvh; overflow:auto; flex-shrink:0;}
+
+.selection-surface .resource-row img {background:#f5f5f0;}
+
+/* Editing handles need contrast against white paper, independently of dark chrome. */
+.interactive-paper { --sage-deep:#4d6044; --primary:#31442a; --ring:#526b46; }
+.canvas-camera-toolbar button:disabled { opacity:var(--opacity-disabled); cursor:default; }
+
+.canvas-inline-actions button {color:var(--accent-foreground);}
